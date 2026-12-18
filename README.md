@@ -35,7 +35,7 @@ I'm a 5th-semester **BS Artificial Intelligence** student at **Mirpur University
 Build impactful AI applications, contribute to open source, and explore AI research.
 
 ## 📫 Connect
-[GitHub](https://github.com/mazahirhussain876-boop) · [LinkedInwww.linkedin.com/in/mazahir-hussain-798507366 · [Email](mazahirhussain876@gmail.com)
+[GitHub](https://github.com/mazahirhussain876-boop) · [LinkedIn]_(www.linkedin.com/in/mazahir-hussain-798507366) · [Email](mazahirhussain876@gmail.com)
 
 ## 📊 GitHub Stats
 <p align="center">
