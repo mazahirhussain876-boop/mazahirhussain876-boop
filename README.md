@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Mazahir Hussain 👋
+# My self Mazahir Hussain 
 
 ### AI/ML Developer · Python Programmer · BS Artificial Intelligence Student
 
@@ -15,25 +15,25 @@
 
 ---
 
-## 👋 A little about me
+## A little about me
 
 I'm a 5th-semester **BS Artificial Intelligence** student at **Mirpur University of Science & Technology (MUST)**, from **Gilgit-Baltistan, Pakistan**. I enjoy turning AI ideas into useful, understandable projects—from environmental risk exploration to language tools.
 
-- 🏔️ Exploring machine learning for landslide-risk analysis
-- 🧠 Learning LLMs, generative AI, and model deployment
-- 🎓 Working toward my degree and building hands-on projects
-- 🌱 Interested in responsible, real-world applications of AI
+- Exploring machine learning for landslide-risk analysis
+- Learning LLMs, generative AI, and model deployment
+- Working toward my degree and building hands-on projects
+- Interested in responsible, real-world applications of AI
 
-## 🚀 Featured projects
+## Featured projects
 
 | Project | What you'll find | Status |
 |---|---|---|
-| [🌍 Landslide Prediction System](https://github.com/mazahirhussain876-boop/landslide-prediction-system) | Streamlit app that classifies environmental inputs into model-generated risk levels, with visualizations | Interactive app |
-| [💬 FAQ Chatbot](https://github.com/mazahirhussain876-boop/CodeAlpha_ChatbotFAQ) | CodeAlpha internship project page for an FAQ chatbot using cosine similarity | Starter README |
+| [ Landslide Prediction System](https://github.com/mazahirhussain876-boop/landslide-prediction-system) | Streamlit app that classifies environmental inputs into model-generated risk levels, with visualizations | Interactive app |
+| [ FAQ Chatbot](https://github.com/mazahirhussain876-boop/CodeAlpha_ChatbotFAQ) | CodeAlpha internship project page for an FAQ chatbot using cosine similarity | Starter README |
 | [🏔️ Landslide Prediction](https://github.com/mazahirhussain876-boop/landslide-prediction) | A project launchpad for future experiments | Starter README |
 
 <details>
-<summary>🧭 What am I exploring?</summary>
+<summary> What am I exploring?</summary>
 
 - Machine learning and data analysis with Python
 - NLP, cosine similarity, and chatbot experiences
@@ -42,7 +42,7 @@ I'm a 5th-semester **BS Artificial Intelligence** student at **Mirpur University
 
 </details>
 
-## 🛠️ Toolbox
+## Toolbox
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,flask,git,github,vscode,linux" alt="Python, PyTorch, TensorFlow, scikit-learn, Flask, Git, GitHub, VS Code, and Linux" />
@@ -50,14 +50,14 @@ I'm a 5th-semester **BS Artificial Intelligence** student at **Mirpur University
 
 **Also exploring:** NLTK · Streamlit · Jupyter Notebook · Cosine Similarity · LSTM
 
-## 🎓 Learning journey
+## Learning journey
 
 - **BS Artificial Intelligence**, MUST (2024–2028)
 - **CodeAlpha Internship** — AI and full-stack development
 - **ULEFUSA / NCEAC-HEC Cohort 3**
 
 <details>
-<summary>✨ A few goals I'm working toward</summary>
+<summary> A few goals I'm working toward</summary>
 
 Build impactful AI applications, contribute to open source, strengthen my research skills, and make my projects easier for others to explore and run.
 
@@ -78,6 +78,6 @@ Build impactful AI applications, contribute to open source, strengthen my resear
 
 <div align="center">
 
-*Curious about AI. Focused on building things that matter.* ✨
+*Curious about AI. Focused on building things that matter.* 
 
 </div>
